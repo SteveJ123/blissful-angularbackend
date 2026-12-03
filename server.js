@@ -432,7 +432,7 @@ const PLAN_AMOUNTS_PAISE = {
 };
 
 // Before 3rd December 2026 in IST (+05:30) regardless of server OS timezone
-const EARLY_BIRD_CUTOFF_IST = new Date("2026-12-03T00:00:00+05:30");
+const EARLY_BIRD_CUTOFF_IST = new Date("2026-12-04T00:00:00+05:30");
 const EARLY_BIRD_DISCOUNT_PAISE = 50000; // Rs 500 = 50,000 paise
 
 function resolveOrderAmountPaise(coursename, fallbackAmount) {
